@@ -1,5 +1,5 @@
-# PIPL - Perkumpulan Insinyur Perangkat Lunak
-Charter for the PIPL CSUI - Perkumpulan Insinyur Perangkat Lunak CSUI 
+# PIPL - Paguyuban Insinyur Perangkat Lunak
+Charter for the PIPL CSUI - Paguyuban Insinyur Perangkat Lunak CSUI 
 
 # Goals
 TBA.
